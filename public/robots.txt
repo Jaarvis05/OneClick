@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: http://www.oneclickevents.info
+
+# Sitemaps
+Sitemap: http://www.oneclickevents.info/sitemap.xml
